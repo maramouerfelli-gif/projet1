@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dar El Benna - Restaurant tunisien</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Jost:wght@300;400;500&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="entete">
+    <a class="logo" href="#accueil">Dar El Benna</a>
+    <button type="button" class="bouton-menu" id="bouton-menu" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">&#9776;</button>
+    <nav class="menu" id="menu">
+      <ul>
+        <li><a href="#histoire">Notre maison</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#carte">La carte</a></li>
+        <li><a href="#offres">Offres</a></li>
+        <li><a href="#reservation">Réservation</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <p class="surtitre">Restaurant traditionnel à Tunis</p>
+      <h1>Dar El Benna</h1>
+      <p class="slogan">Le goût de la maison tunisienne, servi avec le cœur.</p>
+      <div class="actions">
+        <a class="bouton" href="#reservation">Réserver une table</a>
+        <a class="bouton bouton-clair" href="#carte">Voir la carte</a>
+      </div>
+    </section>
+
+    <section class="section" id="histoire">
+      <div class="duo">
+        <img src="salle.jpeg" alt="Salle du restaurant">
+        <div>
+          <p class="surtitre">Marhbe bikom</p>
+          <h2>Notre maison</h2>
+          <p>Dar El Benna est née d'une idée simple : retrouver la cuisine de nos grands-mères. Chaque matin, nous préparons la harissa, roulons le couscous et choisissons les légumes au marché.</p>
+          <p>Dans un décor inspiré des maisons de la Médina, prenez le temps de partager un repas en famille ou entre amis.</p>
+        </div>
+      </div>
+      <ul class="atouts">
+        <li><strong>Fait maison</strong>Recettes transmises de génération en génération</li>
+        <li><strong>Produits frais</strong>Légumes de saison et huile d'olive tunisienne</li>
+        <li><strong>Accueil chaleureux</strong>Une ambiance familiale et conviviale</li>
+      </ul>
+    </section>
+
+    <section class="section" id="galerie">
+      <h2>L'ambiance</h2>
+      <div class="galerie">
+        <figure><img src="partio.jpeg" alt="Patio fleuri"><figcaption>Le patio</figcaption></figure>
+        <figure><img src="cuisine.jpeg" alt="Préparation en cuisine"><figcaption>La cuisine</figcaption></figure>
+        <figure><img src="table.jpeg" alt="Table dressée"><figcaption>La table</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="carte">
+      <h2>La carte</h2>
+      <div class="filtres">
+        <button type="button" class="filtre actif" data-filtre="tout">Tout</button>
+        <button type="button" class="filtre" data-filtre="entrees">Entrées</button>
+        <button type="button" class="filtre" data-filtre="plats">Plats</button>
+        <button type="button" class="filtre" data-filtre="desserts">Desserts</button>
+        <button type="button" class="filtre" data-filtre="boissons">Boissons</button>
+      </div>
+
+      <div class="categorie" data-categorie="entrees">
+        <h3>Entrées</h3>
+        <div class="grille">
+          <article class="plat"><img src="brik.jpeg" alt="Brik à l'œuf"><h4>Brik à l'œuf</h4><p>Œuf, thon et persil.</p><p class="prix">5 DT</p></article>
+          <article class="plat"><img src="salade.jpeg" alt="Salade méchouia"><h4>Salade méchouia</h4><p>Poivrons et tomates grillés.</p><p class="prix">8 DT</p></article>
+          <article class="plat"><img src="chorba.jpeg" alt="Chorba frik"><h4>Chorba frik</h4><p>Soupe au blé vert et à la viande.</p><p class="prix">7 DT</p></article>
+        </div>
+      </div>
+
+      <div class="categorie" data-categorie="plats">
+        <h3>Plats</h3>
+        <div class="grille">
+          <article class="plat"><img src="kosksi alouch.jpeg" alt="Couscous à l'agneau"><h4>Couscous à l'agneau</h4><p>Légumes et pois chiches.</p><p class="prix">24 DT</p></article>
+          <article class="plat"><img src="Gemini_Generated_Image_b2d43db7ac25353c.jpeg" alt="Mloukhia"><h4>Mloukhia</h4><p>Bœuf et pain tabouna.</p><p class="prix">22 DT</p></article>
+          <article class="plat"><img src="kamounya.jpeg" alt="Kamounia"><h4>Kamounia</h4><p>Ragoût de viande au cumin.</p><p class="prix">20 DT</p></article>
+          <article class="plat"><img src="ojaamrguez.jpeg" alt="Ojja merguez"><h4>Ojja merguez</h4><p>Tomates, piments et œufs.</p><p class="prix">15 DT</p></article>
+        </div>
+      </div>
+
+      <div class="categorie" data-categorie="desserts">
+        <h3>Desserts</h3>
+        <div class="grille">
+          <article class="plat"><img src="makroudh.jpeg" alt="Makroudh"><h4>Makroudh</h4><p>Semoule, dattes et miel.</p><p class="prix">6 DT</p></article>
+          <article class="plat"><img src="asida.jpeg" alt="Assida zgougou"><h4>Assida zgougou</h4><p>Pin d'Alep et fruits secs.</p><p class="prix">9 DT</p></article>
+          <article class="plat"><img src="baklawa.jpeg" alt="Baklawa"><h4>Baklawa</h4><p>Fruits secs et sirop.</p><p class="prix">8 DT</p></article>
+          <article class="plat"><img src="bambalouni.jpeg" alt="Bambalouni"><h4>Bambalouni</h4><p>Beignet chaud et sucré.</p><p class="prix">4 DT</p></article>
+        </div>
+      </div>
+
+      <div class="categorie" data-categorie="boissons">
+        <h3>Boissons</h3>
+        <div class="grille">
+          <article class="plat"><img src="the.jpeg" alt="Thé à la menthe"><h4>Thé à la menthe</h4><p>Servi avec des pignons.</p><p class="prix">5 DT</p></article>
+          <article class="plat"><img src="lemoade.jpeg" alt="Citronnade"><h4>Citronnade</h4><p>Citrons frais.</p><p class="prix">4 DT</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="offres">
+      <h2>Promos et packs</h2>
+      <div class="grille">
+        <article class="offre"><h3>Vendredi couscous</h3><p>Couscous à l'agneau chaque vendredi.</p><p class="prix"><del>24 DT</del> 20 DT</p></article>
+        <article class="offre"><h3>Pack Étudiant</h3><p>1 ojja, 1 citronnade, 1 makroudh.</p><p class="prix"><del>25 DT</del> 20 DT</p></article>
+        <article class="offre"><h3>Pack Famille</h3><p>2 méchouias, 4 couscous, 4 citronnades, 4 assidas.</p><p class="prix"><del>164 DT</del> 140 DT</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="reservation">
+      <h2>Réserver une table</h2>
+      <form class="formulaire" id="form-reservation" novalidate>
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" autocomplete="name">
+        <p class="erreur" id="erreur-nom"></p>
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date">
+        <p class="erreur" id="erreur-date"></p>
+        <label for="personnes">Nombre de personnes</label>
+        <input type="number" id="personnes" name="personnes" min="1" max="12">
+        <p class="erreur" id="erreur-personnes"></p>
+        <button type="submit" class="bouton">Réserver</button>
+        <p class="succes" id="succes" role="status"></p>
+      </form>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Contactez-nous</h2>
+      <div class="duo duo-haut">
+        <address>
+          <p><strong>Adresse</strong>Rue de la Médina, Tunis</p>
+          <p><strong>Téléphone</strong><a href="tel:+21600000000">+216 00 000 000</a></p>
+          <p><strong>E-mail</strong><a href="mailto:contact@darelbenna.example">contact@darelbenna.example</a></p>
+          <p><strong>Horaires</strong>Du mardi au dimanche, de 12h à 23h</p>
+          <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Medina+de+Tunis">Voir sur la carte</a></p>
+        </address>
+        <form class="formulaire" id="form-contact" novalidate>
+          <label for="expediteur">Votre nom</label>
+          <input type="text" id="expediteur" name="expediteur">
+          <p class="erreur" id="erreur-expediteur"></p>
+          <label for="email">Votre e-mail</label>
+          <input type="email" id="email" name="email">
+          <p class="erreur" id="erreur-email"></p>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5"></textarea>
+          <p class="erreur" id="erreur-message"></p>
+          <button type="submit" class="bouton">Envoyer</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p class="logo">Dar El Benna</p>
+    <p>Le goût de la Tunisie, depuis notre maison jusqu'à votre table.</p>
+  </footer>
+
+  <button type="button" class="haut" id="haut" aria-label="Retour en haut" hidden>&#8593;</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
